@@ -1,0 +1,5 @@
+{
+  "name": "light-a-wish",
+  "private": true,
+  "scripts": { "build": "node build.js" }
+}
